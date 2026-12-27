@@ -1,12 +1,21 @@
-# Muse OS
+<div align="center">
+  <img width="3000" height="1800" alt="banner-final2" src="https://github.com/user-attachments/assets/c469691c-5486-4fd5-b89c-91f9a8d38ee0" />
 
-**Your Muse already has a computer. Muse OS gives you the door to it.**
+  ---
+
+  <h1>Muse OS</h1>
+
+  <p><strong>Your Muse already has a computer. Muse OS gives you the door to it.</strong><p>
+</div>
+
 
 Every Muse runs on a real machine with substantial storage, memory, and CPU — but normally the owner cannot see that machine, browse its workspace, check how much space is left, or move files in and out except by asking in chat. Muse OS is a desktop-style Muse Space that unlocks that hidden computer: a file manager over a large virtual workspace, drag-and-drop upload, an English terminal with familiar Linux-style commands, a Monaco editor with Vim mode, rich previews, live system status with usage meters, a trash can, downloads and ZIP export, and settings — all owner-only, all inside one space.
 
 It is an imitation desktop in a web page, not a real operating system. There is no SSH, no shell, and no arbitrary program execution. Commands are parsed and mapped to pre-implemented safe operations; writes are confined to the virtual workspace; uploaded files are data and are never executed. What it unlocks is the part owners actually use every day — storage, files, editing, previewing, and visibility into resource use — while the dangerous parts stay sealed.
 
 > This is an unofficial community project. It is not affiliated with or endorsed by Meta. "Muse" branding and any mascot artwork belong to their respective owners; generate your own artwork for your instance.
+
+https://github.com/user-attachments/assets/8645aa35-5735-4793-9682-08bb7e15b8aa
 
 ## Why build one?
 
