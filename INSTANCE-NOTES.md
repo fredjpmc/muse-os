@@ -4,7 +4,7 @@ Personal Muse OS instance built from this fork. Times HKT.
 
 ## Status
 
-- Phases 1-3 complete. Phase 4 started 2026-12-28 01:00 HKT.
+- Phases 1-4 complete.
 - Space is personal, not published/shared.
 - No personal config or secrets in this public fork.
 
@@ -18,7 +18,7 @@ Personal Muse OS instance built from this fork. Times HKT.
 | 2 Terminal / Editor | 2026-12-28 00:25 | ~14m | 36% |
 | Terminal identity | 2026-12-28 00:28 | ~2m | - |
 | 3 System / Recent | 2026-12-28 00:40 | ~6m | 37% |
-| 4 Trash / ZIP / media | in progress | - | - |
+| 4 Trash / ZIP / media | 2026-12-28 01:10 | ~10m | 40% |
 
 Usage = total free-weekly-limit usage after, including chat/checks,
 not builder alone. Phase 1 started at 30%. Duplicate cleanup usage
@@ -44,8 +44,14 @@ was read at 00:07. Reset 2026-12-30 10:10 HKT.
   focused-only polling. Files Recent, shared Settings storage
   figures, accessibility pass. CPU/memory/uptime/host honestly
   unavailable. Harness 33/33 + Phase 2 regression 84/84.
-- **Phase 4:** Trash, download, ZIP, Markdown, media, registry.
-  Include server-side Files view-style preference persistence.
+- **Phase 4:** Trash end-to-end (Files and terminal `rm`/`rmdir`
+  move to Trash with Undo; restore, permanent delete, Empty Trash),
+  single-file download, ZIP export (selections/folders/workspace,
+  Trash excluded, 256 MiB / 2,000-entry limits), ZIP contents
+  listing without extraction, sanitised Markdown preview,
+  video/audio preview, app registry in Settings, and Files view
+  preferences remembered server-side. Harness 74/74 + client 15/15.
+  HTML/SVG stay source-only.
 
 ## Architecture notes
 
@@ -59,9 +65,12 @@ was read at 00:07. Reset 2026-12-30 10:10 HKT.
   Chaining/pipes/redirection/wildcards/interpreters refused.
 - My uploads is a synced copy because the Space runtime is
   filesystem-sandboxed from upload storage.
+- Daily upstream check: original repo issues/commits, linked
+  discussion, and dependency-tree security advisories;
+  important items only.
 
 ## Planned
 
-- After Phase 4: ask owner to confirm scheduled My uploads sync.
+- Ask owner to confirm scheduled My uploads sync.
   Hook-style change check, frequency + on/off settings.
   Trial 6-hour, then hourly; measure cost, monitor, advise.
